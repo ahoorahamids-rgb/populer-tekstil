@@ -1,6 +1,6 @@
 {
 "saturday_overtime": false,
 "saturday_end": "18:00",
-"blocked_users": ["Fatma"],
+"blocked_users": [],
 "active_users": null
 }
